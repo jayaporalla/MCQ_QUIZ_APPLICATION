@@ -1,0 +1,57 @@
+[
+  {
+    "question": "What does HTML stand for?",
+    "options": [
+      "Hyper Text Markup Language",
+      "High Text Machine Language",
+      "Hyperlinks and Text Markup Language",
+      "Home Tool Markup Language"
+    ],
+    "correctAnswer": 1,
+    "explanation": "HTML stands for Hyper Text Markup Language, used to structure web pages."
+  },
+  {
+    "question": "Which company developed JavaScript?",
+    "options": [
+      "Microsoft",
+      "Netscape",
+      "Oracle",
+      "Google"
+    ],
+    "correctAnswer": 2,
+    "explanation": "JavaScript was created by Netscape in 1995 to make web pages interactive."
+  },
+  {
+    "question": "Which of the following is NOT a JavaScript data type?",
+    "options": [
+      "String",
+      "Boolean",
+      "Undefined",
+      "Character"
+    ],
+    "correctAnswer": 4,
+    "explanation": "JavaScript does not have a char data type. Characters are represented using strings."
+  },
+  {
+    "question": "Which HTTP method is used to update existing data on a server?",
+    "options": [
+      "GET",
+      "POST",
+      "PUT",
+      "DELETE"
+    ],
+    "correctAnswer": 3,
+    "explanation": "PUT is used to update or replace an existing resource on the server."
+  },
+  {
+    "question": "Which MongoDB command is used to insert one document?",
+    "options": [
+      "db.collection.addOne()",
+      "db.collection.insertOne()",
+      "db.collection.push()",
+      "db.collection.put()"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The correct method to insert a single document in MongoDB is insertOne()."
+  }
+]
